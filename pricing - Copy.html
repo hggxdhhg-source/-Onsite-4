@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing - ISLAM WEXY</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-500">
+  <header class="bg-gradient-to-r from-green-600 to-blue-900 bg-cover bg-center h-screen transition-colors duration-500">
+    <nav class="flex items-center justify-between px-10 py-6">
+      <h5 class="text-2xl font-bold text-white"><span class="text-green-500">Islam</span> WEXY</h5>
+      <ul class="flex gap-6 text-sm text-white">
+        <li><a href="islam.html" class="text-green-400 border-b-2 border-green-400 pb-1">Home</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="#" class="border-b-2 border-green-400 pb-1">Pricing</a></li>
+      </ul>
+      <ul class="flex gap-6 text-sm text-white items-center">
+        <label class="inline-flex items-center cursor-pointer">
+          <input type="checkbox" id="darkToggle" class="sr-only peer">
+          <div class="relative w-11 h-6 bg-gray-200 rounded-full peer-checked:bg-green-500 after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border after:border-gray-300 after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-full"></div>
+        </label>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Register</a></li>
+      </ul>
+    </nav>
+
+    <div class="container mx-auto flex flex-wrap px-10 items-center justify-between py-16">
+      <div class="w-full text-center">
+        <h1 class="text-5xl font-extrabold text-white mb-8">Pricing</h1>
+        <p class="text-xl text-gray-200 mb-12">Choose the perfect plan for your needs</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="py-16 px-4 max-w-7xl mx-auto text-center transition-colors duration-500" id="pricing">
+    <div class="container mx-auto">
+      <h3 class="text-sm uppercase text-gray-500 dark:text-gray-400">Plans by ISLAM</h3>
+      <h2 class="text-3xl font-bold mb-2">Simple Pricing</h2>
+      <p class="text-sm text-gray-500 dark:text-gray-400 mb-10">Affordable plans tailored for your life.</p>
+
+      <div class="inline-flex mb-12 border rounded-full overflow-hidden dark:border-gray-700">
+        <button id="monthlyBtn" class="px-6 py-2 bg-green-500 text-white font-semibold">Monthly</button>
+        <button id="yearlyBtn" class="px-6 py-2 text-gray-700 dark:text-gray-300">Yearly</button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="border rounded-xl shadow-sm p-8 dark:bg-gray-800 dark:border-gray-700">
+          <h3 class="text-lg font-semibold mb-2">Free</h3>
+          <div class="text-green-500 text-3xl font-bold mb-1">$0<span class="text-base font-normal text-gray-500 dark:text-gray-400">/Month</span></div>
+          <ul class="mt-6 space-y-3 text-left">
+            <li><i class="fas fa-check text-green-500 mr-2"></i>3 Projects</li>
+            <li><i class="fas fa-database text-green-500 mr-2"></i>50GB Storage</li>
+            <li><i class="fas fa-users text-green-500 mr-2"></i>Unlimited Contacts</li>
+            <li><i class="fas fa-globe text-green-500 mr-2"></i>5 Domains</li>
+            <li><i class="fas fa-headset text-green-500 mr-2"></i>Support 24/7</li>
+          </ul>
+          <button class="mt-6 w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-2 rounded-lg transition">Choose Plan</button>
+        </div>
+
+        <div class="relative border-2 border-green-500 rounded-xl shadow-md p-8 dark:bg-gray-800 dark:border-green-500">
+          <div class="absolute -top-3 right-4 bg-pink-600 text-white text-xs px-2 py-1 rounded-full">Most Popular</div>
+          <h3 class="text-lg font-semibold mb-2">Standard</h3>
+          <div class="text-green-500 text-3xl font-bold mb-1">$29<span class="text-base font-normal text-gray-500 dark:text-gray-400">/Month</span></div>
+          <ul class="mt-6 space-y-3 text-left">
+            <li><i class="fas fa-check text-green-500 mr-2"></i>10 Projects</li>
+            <li><i class="fas fa-database text-green-500 mr-2"></i>1TB Storage</li>
+            <li><i class="fas fa-users text-green-500 mr-2"></i>Unlimited Contacts</li>
+            <li><i class="fas fa-globe text-green-500 mr-2"></i>12 Domains</li>
+            <li><i class="fas fa-headset text-green-500 mr-2"></i>Support 24/7</li>
+          </ul>
+          <button class="mt-6 w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-2 rounded-lg transition">Choose Plan</button>
+        </div>
+
+        <div class="border rounded-xl shadow-sm p-8 dark:bg-gray-800 dark:border-gray-700">
+          <h3 class="text-lg font-semibold mb-2">Enterprise</h3>
+          <div class="text-green-500 text-3xl font-bold mb-1">$49<span class="text-base font-normal text-gray-500 dark:text-gray-400">/Month</span></div>
+          <ul class="mt-6 space-y-3 text-left">
+            <li><i class="fas fa-check text-green-500 mr-2"></i>20 Projects</li>
+            <li><i class="fas fa-database text-green-500 mr-2"></i>2.5TB Storage</li>
+            <li><i class="fas fa-users text-green-500 mr-2"></i>Unlimited Contacts</li>
+            <li><i class="fas fa-globe text-green-500 mr-2"></i>18 Domains</li>
+            <li><i class="fas fa-headset text-green-500 mr-2"></i>Support 24/7</li>
+          </ul>
+          <button class="mt-6 w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-2 rounded-lg transition">Choose Plan</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-black h-24 flex items-center justify-center">
+    <div class="text-center text-white text-2xl font-bold">
+      2026 © Wexy, Made With 🍵 By ISLAM MUSTAFA 
+    </div>
+  </footer>
+  <script src="loma.js" defer></script>
+</body>
+</html>
